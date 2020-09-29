@@ -1,6 +1,6 @@
 # Documentation
-* [Create Action](./docs/create-action)
-* [Autowired Action](./docs/autowired-action)
+* [Create Action](docs/create-action)
+* [Autowired Action](docs/autowired-action)
 # Log Book
 * [10 September 2020](https://github.com/sicet7/rpi-school-project/wiki/log/10-September-2020)
 * [11 September 2020](https://github.com/sicet7/rpi-school-project/wiki/log/11-September-2020)
