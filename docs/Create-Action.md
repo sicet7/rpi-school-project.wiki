@@ -1,5 +1,3 @@
-# Create a controller action.
-
 To create a controller action you need to create a class, 
 in the namespace: `App\Actions` and have the class implement the interface:
 `App\Interfaces\ActionInterface`.

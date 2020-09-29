@@ -1,6 +1,6 @@
 # Documentation
-* [Create Action](create-action)
-* [Autowired Action](autowired-action)
+* [Create Action](Create-Action)
+* [Autowired Actions](Autowired-Actions)
 # Log Book
 * [10 September 2020](10-September-2020)
 * [11 September 2020](11-September-2020)

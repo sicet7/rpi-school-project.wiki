@@ -1,5 +1,3 @@
-# Autowired Actions
-
 All Action in the `App\Actions` namespace will be autowired this means that
 you can create constructors for your actions and depend on anything that is
 defined in the container.
