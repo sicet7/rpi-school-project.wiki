@@ -1,5 +1,6 @@
 # Documentation
-* Test123
+* [Create Action](https://github.com/sicet7/rpi-school-project/wiki/docs/create-action)
+* [Autowired Action](https://github.com/sicet7/rpi-school-project/wiki/docs/autowired-action)
 # Log Book
 * [10 September 2020](https://github.com/sicet7/rpi-school-project/wiki/log/10-September-2020)
 * [11 September 2020](https://github.com/sicet7/rpi-school-project/wiki/log/11-September-2020)
