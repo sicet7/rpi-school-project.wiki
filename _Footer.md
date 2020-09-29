@@ -1,1 +1,1 @@
-[<p align="center">Go to Home</p>](https://github.com/sicet7/rpi-school-project/wiki)
+# [<p align="center">Go to Home</p>](https://github.com/sicet7/rpi-school-project/wiki)
