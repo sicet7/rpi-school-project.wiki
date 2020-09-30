@@ -1,6 +1,11 @@
 # Documentation
-* [Create Action](Create-Action)
-* [Autowired Actions](Autowired-Actions)
+* [API - Create Entry](API-Create-Entry)
+* [API - Update Entry](API-Update-Entry)
+* [API - Delete Entry](API-Delete-Entry)
+* [API - Get Specific Entry](API-Get-Specific-Entry)
+* [API - Get Entry List](API-Get-Entry-List)
+* [PHP - Create Action](PHP-Create-Action)
+* [PHP - Autowired Actions](PHP-Autowired-Actions)
 # Log Book
 * [10 September 2020](10-September-2020)
 * [11 September 2020](11-September-2020)
