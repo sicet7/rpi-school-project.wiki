@@ -11,6 +11,7 @@ php
 composer
 ```
 
+#### Run the project
 ```shell script
 # Clone the project
 git clone git@github.com:sicet7/rpi-school-project.git
