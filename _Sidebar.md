@@ -6,6 +6,7 @@
 * [API - Get Entry List](API-Get-Entry-List)
 * [PHP - Create Action](PHP-Create-Action)
 * [PHP - Autowired Actions](PHP-Autowired-Actions)
+* [MBED - Change Options](MBED-Change-Options)
 # Log Book
 * [10 September 2020](10-September-2020)
 * [11 September 2020](11-September-2020)

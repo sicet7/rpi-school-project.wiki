@@ -4,6 +4,7 @@
     <list default="true" id="12f7c9f7-9737-4e86-9d86-dd3a5cb045d5" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,7 +50,7 @@
       <workItem from="1601449777846" duration="137000" />
       <workItem from="1601455771863" duration="10821000" />
       <workItem from="1601485076407" duration="783000" />
-      <workItem from="1601537305002" duration="570000" />
+      <workItem from="1601537305002" duration="4036000" />
     </task>
     <servers />
   </component>

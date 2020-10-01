@@ -1,4 +1,18 @@
 > Use the Sidebar to navigate to other pages.
+## Project
+This project was made with the intention of measuring `temperature`, 
+`humidity`, `sound` and `light` changes in an office environment.
+
+Readings will be shown in the graphs rendered on the root HTML page.
+The Data will be collected every 5 seconds from the mbed project and sent with
+a HTTP POST request to the `Entry` API endpoint.
+
+The data collected will be stored in the database to provide historic graphs(to be implemented later)
+
+In the mbed project it is possible to adjust how often the client will send
+the data to the API.
+
+
 
 ## Running the project
 
